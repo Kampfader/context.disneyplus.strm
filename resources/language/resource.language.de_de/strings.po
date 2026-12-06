@@ -1,0 +1,297 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: context.slyguy.strmexport\n"
+"Language: de_DE\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#30001"
+msgid "STRM Sync Disney+"
+msgstr "STRM Sync Disney+"
+
+msgctxt "#30002"
+msgid "Sync as STRM (subscription)"
+msgstr "Als STRM synchronisieren (Abo)"
+
+msgctxt "#30100"
+msgid "General"
+msgstr "Allgemein"
+
+msgctxt "#30101"
+msgid "Output folder"
+msgstr "Zielordner"
+
+msgctxt "#30102"
+msgid "Include subfolders (seasons, collections, ...)"
+msgstr "Unterordner einbeziehen (Staffeln, Sammlungen, ...)"
+
+msgctxt "#30103"
+msgid "Maximum folder depth"
+msgstr "Maximale Ordnertiefe"
+
+msgctxt "#30104"
+msgid "Overwrite existing .strm files (single export only)"
+msgstr "Vorhandene .strm-Dateien überschreiben (nur Einzel-Export)"
+
+msgctxt "#30105"
+msgid "Update video library after export"
+msgstr "Videobibliothek nach dem Export aktualisieren"
+
+msgctxt "#30106"
+msgid "Ask for confirmation before exporting"
+msgstr "Vor dem Export nachfragen"
+
+msgctxt "#30110"
+msgid "Subscriptions and automatic update"
+msgstr "Abos und automatische Aktualisierung"
+
+msgctxt "#30111"
+msgid "Automatic update of subscriptions"
+msgstr "Automatische Aktualisierung der Abos"
+
+msgctxt "#30112"
+msgid "Messages during automatic update"
+msgstr "Meldungen bei automatischer Aktualisierung"
+
+msgctxt "#30113"
+msgid "Update all subscriptions now"
+msgstr "Jetzt alle Abos aktualisieren"
+
+msgctxt "#30114"
+msgid "Manage subscriptions"
+msgstr "Abos verwalten"
+
+msgctxt "#30115"
+msgid "Mirror mode safety: max. share of files that may be deleted at once (%)"
+msgstr "Spiegel-Modus Sicherung: max. Anteil Dateien, die auf einmal gelöscht werden dürfen (%)"
+
+msgctxt "#30116"
+msgid "Clean video library after files were deleted"
+msgstr "Videobibliothek bereinigen, nachdem Dateien gelöscht wurden"
+
+msgctxt "#30117"
+msgid "Browse Disney+ and export folders"
+msgstr "Disney+ durchsuchen und Ordner exportieren"
+
+msgctxt "#30118"
+msgid "Change output folder..."
+msgstr "Zielordner ändern ..."
+
+msgctxt "#30120"
+msgid "Off"
+msgstr "Aus"
+
+msgctxt "#30121"
+msgid "At Kodi start"
+msgstr "Beim Kodi-Start"
+
+msgctxt "#30122"
+msgid "Every 6 hours"
+msgstr "Alle 6 Stunden"
+
+msgctxt "#30123"
+msgid "Every 12 hours"
+msgstr "Alle 12 Stunden"
+
+msgctxt "#30124"
+msgid "Daily"
+msgstr "Täglich"
+
+msgctxt "#30125"
+msgid "Weekly"
+msgstr "Wöchentlich"
+
+msgctxt "#30130"
+msgid "None"
+msgstr "Keine"
+
+msgctxt "#30131"
+msgid "Summary only"
+msgstr "Nur Zusammenfassung"
+
+msgctxt "#30132"
+msgid "Progress and summary"
+msgstr "Fortschritt und Zusammenfassung"
+
+msgctxt "#30200"
+msgid "Select output folder for the .strm files"
+msgstr "Zielordner für die .strm-Dateien wählen"
+
+msgctxt "#30201"
+msgid "Export '%s' to:[CR]%s[CR][CR]Subfolders included: %s"
+msgstr "'%s' exportieren nach:[CR]%s[CR][CR]Unterordner einbezogen: %s"
+
+msgctxt "#30202"
+msgid "Scanning: %s"
+msgstr "Durchsuche: %s"
+
+msgctxt "#30203"
+msgid "Created: %d movies, %d episodes"
+msgstr "Erstellt: %d Filme, %d Folgen"
+
+msgctxt "#30204"
+msgid "Done.[CR]New movies: %d[CR]New episodes: %d[CR]Already existing: %d[CR]Skipped (trailers, live, duplicates): %d[CR][CR]Folder: %s"
+msgstr "Fertig.[CR]Neue Filme: %d[CR]Neue Folgen: %d[CR]Bereits vorhanden: %d[CR]Übersprungen (Trailer, Live, Duplikate): %d[CR][CR]Ordner: %s"
+
+msgctxt "#30205"
+msgid "Cancelled.[CR]New movies: %d[CR]New episodes: %d"
+msgstr "Abgebrochen.[CR]Neue Filme: %d[CR]Neue Folgen: %d"
+
+msgctxt "#30206"
+msgid "No playable items found. Enable 'Include subfolders' or open a different folder."
+msgstr "Keine abspielbaren Einträge gefunden. 'Unterordner einbeziehen' aktivieren oder einen anderen Ordner wählen."
+
+msgctxt "#30207"
+msgid "Export failed: %s"
+msgstr "Export fehlgeschlagen: %s"
+
+msgctxt "#30208"
+msgid "yes"
+msgstr "ja"
+
+msgctxt "#30209"
+msgid "no"
+msgstr "nein"
+
+msgctxt "#30211"
+msgid "[%d/%d] %s"
+msgstr "[%d/%d] %s"
+
+msgctxt "#30212"
+msgid "Subscription added: %s"
+msgstr "Abo hinzugefügt: %s"
+
+msgctxt "#30213"
+msgid "This folder is already a subscription."
+msgstr "Dieser Ordner ist bereits ein Abo."
+
+msgctxt "#30214"
+msgid "No subscriptions yet. Use 'Sync as STRM (subscription)' on a folder."
+msgstr "Noch keine Abos. Auf einem Ordner 'Als STRM synchronisieren (Abo)' wählen."
+
+msgctxt "#30215"
+msgid "Subscriptions updated: %d new movies, %d new episodes"
+msgstr "Abos aktualisiert: %d neue Filme, %d neue Folgen"
+
+msgctxt "#30216"
+msgid "Subscriptions checked: nothing new"
+msgstr "Abos geprüft: nichts Neues"
+
+msgctxt "#30217"
+msgid "Done (%d subscriptions).[CR]New movies: %d[CR]New episodes: %d[CR]Already existing: %d"
+msgstr "Fertig (%d Abos).[CR]Neue Filme: %d[CR]Neue Folgen: %d[CR]Bereits vorhanden: %d"
+
+msgctxt "#30218"
+msgid "Subscriptions (select one to edit)"
+msgstr "Abos (zum Bearbeiten auswählen)"
+
+msgctxt "#30219"
+msgid "%s  (last: %s, +%d)"
+msgstr "%s  (zuletzt: %s, +%d)"
+
+msgctxt "#30220"
+msgid "Remove %d subscription(s)? Existing .strm files are kept."
+msgstr "%d Abo(s) entfernen? Vorhandene .strm-Dateien bleiben erhalten."
+
+msgctxt "#30221"
+msgid "never"
+msgstr "noch nie"
+
+msgctxt "#30222"
+msgid "Update all subscriptions now"
+msgstr "Jetzt alle Abos aktualisieren"
+
+msgctxt "#30223"
+msgid "Manage subscriptions"
+msgstr "Abos verwalten"
+
+msgctxt "#30224"
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgctxt "#30225"
+msgid "Please set an output folder first."
+msgstr "Bitte zuerst einen Zielordner festlegen."
+
+msgctxt "#30226"
+msgid "The folder will also be remembered as a subscription."
+msgstr "Der Ordner wird zusätzlich als Abo gemerkt."
+
+msgctxt "#30227"
+msgid "%d removed"
+msgstr "%d entfernt"
+
+msgctxt "#30228"
+msgid "Removed: %d"
+msgstr "Entfernt: %d"
+
+msgctxt "#30229"
+msgid "nothing was found in the folder (not logged in?)"
+msgstr "im Ordner wurde nichts gefunden (nicht eingeloggt?)"
+
+msgctxt "#30230"
+msgid "the listing was incomplete (errors or depth limit)"
+msgstr "die Auflistung war unvollständig (Fehler oder Tiefenlimit)"
+
+msgctxt "#30231"
+msgid "Mirror mode for '%s' stopped: %s.[CR]Delete %d files anyway?"
+msgstr "Spiegel-Modus für '%s' gestoppt: %s.[CR]Trotzdem %d Dateien löschen?"
+
+msgctxt "#30232"
+msgid "%d of %d titles would disappear"
+msgstr "%d von %d Titeln würden verschwinden"
+
+msgctxt "#30233"
+msgid "Mirror mode stopped for '%s': %s"
+msgstr "Spiegel-Modus für '%s' gestoppt: %s"
+
+msgctxt "#30234"
+msgid "Mirror mode: %s (select to switch)"
+msgstr "Spiegel-Modus: %s (zum Umschalten wählen)"
+
+msgctxt "#30235"
+msgid "on"
+msgstr "an"
+
+msgctxt "#30236"
+msgid "off"
+msgstr "aus"
+
+msgctxt "#30237"
+msgid " [mirror]"
+msgstr " [Spiegel]"
+
+msgctxt "#30238"
+msgid "Enable mirror mode for this subscription?[CR]Titles that disappear from the folder are then deleted (only .strm files created by this add-on)."
+msgstr "Spiegel-Modus für dieses Abo aktivieren?[CR]Titel, die aus dem Ordner verschwinden, werden dann gelöscht (nur .strm-Dateien, die dieses Addon angelegt hat)."
+
+msgctxt "#30239"
+msgid "Remove subscription"
+msgstr "Abo entfernen"
+
+msgctxt "#30240"
+msgid "Back"
+msgstr "Zurück"
+
+msgctxt "#30241"
+msgid "Browse Disney+ and export folders"
+msgstr "Disney+ durchsuchen und Ordner exportieren"
+
+msgctxt "#30242"
+msgid "» Export this folder"
+msgstr "» Diesen Ordner exportieren"
+
+msgctxt "#30243"
+msgid "» Sync this folder (subscription)"
+msgstr "» Diesen Ordner synchronisieren (Abo)"
+
+msgctxt "#30244"
+msgid "‹ Back"
+msgstr "‹ Zurück"
+
+msgctxt "#30245"
+msgid "This folder could not be read. Is the Disney+ add-on logged in?"
+msgstr "Dieser Ordner konnte nicht gelesen werden. Ist das Disney+-Addon eingeloggt?"
+
+msgctxt "#30246"
+msgid "Output folder set: %s"
+msgstr "Zielordner gesetzt: %s"

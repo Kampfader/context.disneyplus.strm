@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="context.slyguy.strmexport" name="STRM Sync Disney+" version="1.2.4" provider-name="local">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="kodi.context.item">
+    <menu id="kodi.core.main">
+      <item library="context.py">
+        <label>30002</label>
+        <visible>[String.StartsWith(ListItem.FolderPath,plugin://slyguy.disney.plus) | String.StartsWith(ListItem.FileNameAndPath,plugin://slyguy.disney.plus)] + ListItem.IsFolder</visible>
+      </item>
+    </menu>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.python.script" library="script.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <news>1.2.4: Fixed default output folder special://profile/DisneyPlus-Library/, folder picker button on top of the settings
+1.2.3: Output folder editable in settings (text field + folder picker), renamed to "STRM Sync Disney+", service starts 30 seconds after Kodi start
+1.2.2: Single context menu entry "Sync as STRM (subscription)", service starts 20 seconds after Kodi start
+1.2.1: Built-in Disney+ browser (Programs > STRM Export), more tolerant context menu condition, log line at start
+1.2.0: Mirror mode (removes .strm files of titles that disappeared from a subscribed folder, with safety checks)
+1.1.0: Subscriptions, "update now" button, automatic updates with notifications</news>
+    <summary lang="en_GB">Sync folders of the SlyGuy Disney+ add-on as .strm files</summary>
+    <summary lang="de_DE">Ordner des SlyGuy-Disney+-Addons als .strm-Dateien synchronisieren</summary>
+    <description lang="en_GB">Adds "Sync as STRM (subscription)" to the context menu of folders in the SlyGuy Disney+ add-on. Movies and episodes are written as .strm files in the Kodi library folder structure; subscribed folders can be updated manually or automatically, optionally in mirror mode.</description>
+    <description lang="de_DE">Fügt im Kontextmenü von Ordnern des SlyGuy-Disney+-Addons den Eintrag "Als STRM synchronisieren (Abo)" hinzu. Filme und Folgen werden als .strm-Dateien in der Kodi-Bibliotheksstruktur geschrieben; gemerkte Ordner lassen sich manuell oder automatisch aktualisieren, auf Wunsch im Spiegel-Modus.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>
