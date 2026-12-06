@@ -16,7 +16,7 @@ A Kodi add-on that exports movies and TV shows from the Disney+ add-on (`slyguy.
 - Installed & logged-in **Disney+ add-on (`slyguy.disney.plus`)**
 
 ### Quick Setup
-1. Download the add-on ZIP via **[Download ZIP](https://github.com/Kampfader/context.disney.plus.strm/archive/refs/heads/main.zip)** (or click **Code → Download ZIP** at the top of this page) and install it in Kodi via **Add-ons → Install from zip file**.
+1. Download the add-on ZIP via **[Download ZIP](https://github.com/Kampfader/context.disneyplus.strm/archive/refs/heads/main.zip)** (or click **Code → Download ZIP** at the top of this page) and install it in Kodi via **Add-ons → Install from zip file**.
 2. Open the add-on settings and choose your output folder under **General → Change output folder...** (default: `<special://profile/DisneyPlus-Library>`).
 3. Add the generated **`Movies`** and **`Shows`** folders as video sources in Kodi (**Media → Library → Videos → Add videos...**) with the matching scrapers.
 
@@ -48,7 +48,7 @@ Ein Kodi-Add-on, das Filme und Serien aus dem Disney+-Add-on (`slyguy.disney.plu
 - Installiertes & eingeloggtes **Disney+-Add-on (`slyguy.disney.plus`)**
 
 ### Kurzanleitung
-1. Lade das Add-on über **[ZIP herunterladen](https://github.com/Kampfader/context.disney.plus.strm/archive/refs/heads/main.zip)** (oder oben über **Code → Download ZIP**) herunter und installiere es in Kodi über **Add-ons → Aus ZIP-Datei installieren**.
+1. Lade das Add-on über **[ZIP herunterladen](https://github.com/Kampfader/context.disneyplus.strm/archive/refs/heads/main.zip)** (oder oben über **Code → Download ZIP**) herunter und installiere es in Kodi über **Add-ons → Aus ZIP-Datei installieren**.
 2. Lege in den Add-on-Einstellungen unter **Allgemein → Zielordner ändern ...** den Speicherort fest (Standard: `<special://profile/DisneyPlus-Library>`).
 3. Füge die erzeugten Unterordner **`Movies`** und **`Shows`** unter **Medien → Bibliothek → Videos → Videos hinzufügen...** mit dem jeweiligen Scraper als Videoquellen hinzu.
 
